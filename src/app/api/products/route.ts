@@ -19,7 +19,7 @@ export async function GET(request: Request) {
         query = query.eq('is_featured', true);
       }
       const { data, error } = await query.order('created_at', { ascending: true });
-      if (!error && data && data.length > 0) {
+      if (!error && data) {
         return NextResponse.json(data);
       }
     }

@@ -17,7 +17,7 @@ export async function getProducts(options?: { activeOnly?: boolean; featuredOnly
         const res = await fetch(`/api/products?${queryParams.toString()}`, { cache: 'no-store' });
         if (res.ok) {
           const data = await res.json();
-          if (Array.isArray(data) && data.length > 0) {
+          if (Array.isArray(data)) {
             inMemoryProducts = data;
             return data as Product[];
           }
@@ -37,7 +37,7 @@ export async function getProducts(options?: { activeOnly?: boolean; featuredOnly
         query = query.eq('is_featured', true);
       }
       const { data, error } = await query.order('created_at', { ascending: true });
-      if (!error && data && data.length > 0) {
+      if (!error && data) {
         inMemoryProducts = data as Product[];
         return data as Product[];
       }
