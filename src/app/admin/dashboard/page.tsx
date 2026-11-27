@@ -2,18 +2,20 @@
 
 import React, { useEffect, useState, useCallback } from 'react';
 import Link from 'next/link';
-import { Package, Inbox, MessageSquare, Clock, ArrowUpRight, RefreshCw } from 'lucide-react';
+import { Package, Inbox, MessageSquare, Clock, ArrowUpRight, RefreshCw, TrendingUp } from 'lucide-react';
 import { AdminHeader } from '@/components/admin/AdminHeader';
 import { getProducts } from '@/services/product.service';
 import { getBulkInquiries } from '@/services/inquiry.service';
 import { getContactMessages } from '@/services/contact.service';
-import { Product, BulkInquiry, ContactMessage } from '@/types';
+import { getStats } from '@/services/stats.service';
+import { Product, BulkInquiry, ContactMessage, CompanyStat } from '@/types';
 import { formatDate } from '@/lib/utils';
 
 export default function AdminDashboardPage() {
   const [products, setProducts] = useState<Product[]>([]);
   const [inquiries, setInquiries] = useState<BulkInquiry[]>([]);
   const [messages, setMessages] = useState<ContactMessage[]>([]);
+  const [statCount, setStatCount] = useState<number>(5);
   const [loading, setLoading] = useState(true);
   const [refreshing, setRefreshing] = useState(false);
 
@@ -22,14 +24,16 @@ export default function AdminDashboardPage() {
     else setLoading(true);
 
     try {
-      const [prods, inqs, msgs] = await Promise.all([
+      const [prods, inqs, msgs, st] = await Promise.all([
         getProducts({ activeOnly: false }),
         getBulkInquiries(),
         getContactMessages(),
+        getStats({ activeOnly: false }),
       ]);
       setProducts(prods);
       setInquiries(inqs);
       setMessages(msgs);
+      setStatCount(st.length);
     } catch (err) {
       console.error('Failed to load dashboard data:', err);
     } finally {
@@ -77,6 +81,14 @@ export default function AdminDashboardPage() {
       color: 'text-[#267B43]',
       bgColor: 'bg-emerald-50',
     },
+    {
+      name: 'Active Milestones',
+      value: statCount,
+      href: '/admin/stats',
+      icon: TrendingUp,
+      color: 'text-indigo-600',
+      bgColor: 'bg-indigo-50',
+    },
   ];
 
   return (
@@ -113,7 +125,7 @@ export default function AdminDashboardPage() {
         </div>
 
         {/* Metric Cards */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-3.5 sm:gap-4 lg:gap-5">
           {stats.map((stat) => {
             const Icon = stat.icon;
             return (

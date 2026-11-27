@@ -8,6 +8,7 @@ import {
   Package,
   Inbox,
   MessageSquare,
+  TrendingUp,
   ExternalLink,
   LogOut,
   X,
@@ -26,6 +27,7 @@ export const AdminSidebar: React.FC<AdminSidebarProps> = ({ onClose, className =
   const links = [
     { name: 'Dashboard Overview', href: '/admin/dashboard', icon: LayoutDashboard },
     { name: 'Products Management', href: '/admin/products', icon: Package },
+    { name: 'Milestones & Stats', href: '/admin/stats', icon: TrendingUp },
     { name: 'Bulk Trade Inquiries', href: '/admin/inquiries', icon: Inbox },
     { name: 'Contact Messages', href: '/admin/messages', icon: MessageSquare },
   ];
