@@ -212,15 +212,14 @@ export default function AdminDashboardPage() {
                       </td>
                       <td className="py-4 px-6">
                         <span
-                          className={`inline-block px-2.5 py-1 rounded-full text-[10px] font-semibold uppercase tracking-wider ${
-                            inq.status === 'pending'
+                          className={`inline-block px-2.5 py-1 rounded-full text-[10px] font-semibold uppercase tracking-wider ${inq.status === 'pending'
                               ? 'bg-amber-100 text-amber-800'
                               : inq.status === 'contacted'
-                              ? 'bg-blue-100 text-blue-800'
-                              : inq.status === 'in_discussion'
-                              ? 'bg-purple-100 text-purple-800'
-                              : 'bg-emerald-100 text-emerald-800'
-                          }`}
+                                ? 'bg-blue-100 text-blue-800'
+                                : inq.status === 'in_discussion'
+                                  ? 'bg-purple-100 text-purple-800'
+                                  : 'bg-emerald-100 text-emerald-800'
+                            }`}
                         >
                           {inq.status.replace('_', ' ')}
                         </span>
