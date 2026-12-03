@@ -24,7 +24,7 @@ export const ProductCollection: React.FC<ProductCollectionProps> = ({ products }
             <span className="text-[10px] sm:text-[11px] uppercase tracking-wider sm:tracking-[0.22em] font-semibold text-stone-500 block mb-2">
               THE COMFIT COLLECTION
             </span>
-            <h2 className="font-serif text-2xl sm:text-3xl lg:text-4xl text-[#1C2C40] tracking-tight">
+            <h2 className="font-heading font-bold text-2xl sm:text-3xl lg:text-4xl text-[#1C2C40] tracking-[-0.02em] leading-[1.18]">
               Find your colour of joy.
             </h2>
           </div>

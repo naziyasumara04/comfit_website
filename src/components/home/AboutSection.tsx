@@ -36,15 +36,15 @@ export const AboutSection: React.FC = () => {
               ROOTED IN GUJARAT
             </span>
 
-            {/* Serif Heading */}
-            <h2 className="font-serif text-2xl sm:text-3xl md:text-4xl lg:text-5xl text-[#1C2C40] leading-tight tracking-tight">
+            {/* Heading */}
+            <h2 className="font-heading font-bold text-2xl sm:text-3xl md:text-4xl lg:text-[42px] text-[#1C2C40] leading-[1.16] tracking-[-0.025em]">
               A simple fruit.
               <br />
               A colourful point of view.
             </h2>
 
             {/* Story Paragraph */}
-            <p className="mt-4 sm:mt-6 text-xs sm:text-sm md:text-base text-stone-600 leading-relaxed">
+            <p className="mt-4 sm:mt-6 text-sm sm:text-[15px] md:text-base text-stone-600 leading-[1.68]">
               Established in 2021 in Sabarkantha, Gujarat, Comfit Foods brings a thoughtful approach to candied papaya.
               Part of GHK Foods, we&apos;re here for the people who turn simple ingredients into something special.
             </p>

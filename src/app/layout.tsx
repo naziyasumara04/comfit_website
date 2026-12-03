@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from 'next';
-import { Playfair_Display, Plus_Jakarta_Sans } from 'next/font/google';
+import { Manrope, Inter } from 'next/font/google';
 import './globals.css';
 import { COMPANY_INFO } from '@/lib/constants';
 
@@ -10,16 +10,16 @@ export const viewport: Viewport = {
   themeColor: '#FFFCF8',
 };
 
-const serifFont = Playfair_Display({
+const headingFont = Manrope({
   subsets: ['latin'],
-  variable: '--font-playfair',
+  variable: '--font-manrope',
   display: 'swap',
-  weight: ['400', '500', '600', '700'],
+  weight: ['500', '600', '700', '800'],
 });
 
-const sansFont = Plus_Jakarta_Sans({
+const bodyFont = Inter({
   subsets: ['latin'],
-  variable: '--font-jakarta',
+  variable: '--font-inter',
   display: 'swap',
   weight: ['400', '500', '600', '700'],
 });
@@ -77,7 +77,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${serifFont.variable} ${sansFont.variable} scroll-smooth antialiased`}
+      className={`${headingFont.variable} ${bodyFont.variable} scroll-smooth antialiased`}
     >
       <body className="min-h-screen flex flex-col bg-[#FFFCF8] text-[#1C2C40] selection:bg-[#C9184A] selection:text-white">
         {children}

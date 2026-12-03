@@ -24,11 +24,11 @@ export const StatsSection: React.FC<StatsSectionProps> = ({ stats = [] }) => {
           <span className="text-[10px] sm:text-[11px] uppercase tracking-wider sm:tracking-[0.22em] font-semibold text-[#267B43] block mb-2 sm:mb-3">
             GROWTH & REACH · SABARKANTHA, GUJARAT
           </span>
-          <h2 className="font-serif text-2xl sm:text-3xl md:text-4xl lg:text-[40px] text-[#1C2C40] leading-tight tracking-tight">
+          <h2 className="font-heading font-bold text-2xl sm:text-3xl md:text-4xl lg:text-[40px] text-[#1C2C40] leading-[1.18] tracking-[-0.025em]">
             Numbers that reflect our{' '}
-            <span className="italic text-[#C9184A] font-normal">dedication.</span>
+            <span className="text-[#C9184A] font-semibold">dedication.</span>
           </h2>
-          <p className="mt-3 text-xs sm:text-sm md:text-base text-stone-600 leading-relaxed max-w-2xl mx-auto">
+          <p className="mt-3 text-sm sm:text-[15px] md:text-base text-stone-600 leading-[1.68] max-w-2xl mx-auto">
             From carefully chosen raw papayas in Gujarat to hundreds of bakeries, confectioners, and sweet celebrations across India.
           </p>
         </div>
@@ -49,7 +49,7 @@ export const StatsSection: React.FC<StatsSectionProps> = ({ stats = [] }) => {
                 <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-transparent via-[#C9184A] to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
 
                 {/* Big Stat Value Number */}
-                <div className="font-serif text-3xl sm:text-4xl md:text-4xl lg:text-5xl font-bold text-[#C9184A] tracking-tight leading-none group-hover:scale-105 transition-transform duration-300">
+                <div className="font-heading text-3xl sm:text-4xl md:text-4xl lg:text-[44px] font-extrabold text-[#C9184A] tracking-[-0.03em] leading-none group-hover:scale-105 transition-transform duration-300">
                   {stat.value}
                 </div>
 

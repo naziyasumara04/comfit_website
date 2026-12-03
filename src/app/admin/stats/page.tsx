@@ -93,7 +93,7 @@ export default function AdminStatsPage() {
     <div className="flex-1 flex flex-col">
       <AdminHeader
         title="Milestones & Numbers"
-        subtitle="Manage key achievements, metrics, and reach numbers displayed on the Comfit homepage."
+        subtitle="Manage key achievements, metrics, and reach numbers displayed on the About Us page."
       />
 
       <div className="p-4 sm:p-6 lg:p-8 space-y-6 max-w-7xl w-full">
@@ -237,7 +237,7 @@ export default function AdminStatsPage() {
                   {editingStat ? 'Edit Milestone' : 'Add New Milestone'}
                 </h3>
                 <p className="text-[11px] text-stone-500">
-                  {editingStat ? 'Update number or label' : 'Create a new counter for homepage'}
+                  {editingStat ? 'Update number or label' : 'Create a new counter for About Us page'}
                 </p>
               </div>
               <button

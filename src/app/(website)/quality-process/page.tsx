@@ -38,15 +38,15 @@ export default function QualityProcessPage() {
               <span className="text-[10px] sm:text-[11px] uppercase tracking-wider sm:tracking-[0.22em] font-semibold text-[#267B43] block mb-2 sm:mb-3">
                 COMFIT FOODS · CARE FROM FRUIT TO FINISH
               </span>
-              <h1 className="font-serif text-3xl sm:text-4xl md:text-5xl lg:text-6xl text-[#1C2C40] tracking-tight leading-[1.14] sm:leading-[1.12]">
+              <h1 className="font-heading font-bold text-3xl sm:text-4xl md:text-5xl lg:text-[54px] text-[#1C2C40] tracking-[-0.025em] leading-[1.12]">
                 Thoughtful care.
                 <br />
                 Beautiful little possibilities.
               </h1>
-              <p className="mt-3 sm:mt-4 text-[11px] sm:text-xs md:text-sm font-semibold tracking-wider sm:tracking-[0.16em] uppercase text-[#C9184A]">
+              <p className="mt-3 sm:mt-4 text-[11px] sm:text-xs md:text-[13px] font-semibold tracking-wider sm:tracking-[0.16em] uppercase text-[#C9184A]">
                 TASTE THE COLOURS OF JOY · PROCESS & STANDARDS
               </p>
-              <p className="mt-4 sm:mt-5 text-xs sm:text-sm md:text-base text-stone-600 leading-relaxed max-w-xl">
+              <p className="mt-4 sm:mt-5 text-sm sm:text-[15px] md:text-base text-stone-600 leading-[1.68] max-w-xl">
                 From the first piece of papaya to the final sealed pouch, explore the journey behind a colourful baking ingredient — and the details that help you use it with confidence.
               </p>
               <div className="mt-6 sm:mt-8 flex flex-col sm:flex-row items-stretch sm:items-center gap-3 sm:gap-4">
@@ -106,7 +106,7 @@ export default function QualityProcessPage() {
               <span className="text-[11px] uppercase tracking-[0.22em] font-semibold text-stone-500 block mb-2">
                 FROM FRUIT TO FINISH
               </span>
-              <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl text-[#1C2C40]">
+              <h2 className="font-heading font-bold text-3xl sm:text-4xl lg:text-[44px] text-[#1C2C40] tracking-[-0.025em] leading-[1.16]">
                 The making of a little joy.
               </h2>
             </div>
@@ -172,10 +172,10 @@ export default function QualityProcessPage() {
             <span className="text-[11px] uppercase tracking-[0.25em] font-semibold text-[#267B43] block mb-3">
               OUR APPROACH
             </span>
-            <h2 className="font-serif text-3xl sm:text-4xl text-[#1C2C40] tracking-tight leading-tight">
+            <h2 className="font-heading font-bold text-3xl sm:text-4xl text-[#1C2C40] tracking-[-0.02em] leading-[1.18]">
               Care belongs in every detail.
             </h2>
-            <p className="mt-5 text-xs sm:text-sm text-stone-700 leading-relaxed max-w-lg">
+            <p className="mt-5 text-sm sm:text-[15px] text-stone-700 leading-[1.68] max-w-lg">
               Good product conversations are as important as good presentation. We welcome questions about the current product specification, packaging and storage — so you can make informed decisions for your kitchen or business.
             </p>
             <div className="mt-6">
@@ -201,7 +201,7 @@ export default function QualityProcessPage() {
               <span className="text-[11px] uppercase tracking-[0.22em] font-semibold text-stone-500 block mb-2">
                 THE PRACTICAL DETAILS
               </span>
-              <h2 className="font-serif text-3xl sm:text-4xl text-[#1C2C40]">
+              <h2 className="font-heading font-bold text-3xl sm:text-4xl text-[#1C2C40] tracking-[-0.02em] leading-[1.18]">
                 Know what&apos;s in the plan.
               </h2>
             </div>
@@ -291,10 +291,10 @@ export default function QualityProcessPage() {
               <span className="text-[10px] sm:text-[11px] uppercase tracking-[0.25em] font-semibold text-stone-500 block mb-2">
                 A DETAILED OUTLINE
               </span>
-              <h2 className="font-serif text-3xl sm:text-4xl text-[#1C2C40] leading-tight">
+              <h2 className="font-heading font-bold text-3xl sm:text-4xl text-[#1C2C40] tracking-[-0.02em] leading-[1.18]">
                 Need the finer details?
               </h2>
-              <p className="mt-3 text-xs sm:text-sm text-stone-600 leading-relaxed">
+              <p className="mt-3 text-sm sm:text-[15px] text-stone-600 leading-[1.68]">
                 Request the current ingredient, allergen and product specification. Tell us your intended use and the documentation you need.
               </p>
             </div>

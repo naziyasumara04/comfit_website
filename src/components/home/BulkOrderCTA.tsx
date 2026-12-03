@@ -27,10 +27,10 @@ export const BulkOrderCTA: React.FC<BulkOrderCTAProps> = ({
             <span className="text-[10px] sm:text-[11px] uppercase tracking-wider sm:tracking-[0.25em] font-semibold text-pink-200 block mb-2">
               LET&apos;S CREATE SOMETHING SWEET
             </span>
-            <h2 className="font-serif text-xl sm:text-2xl md:text-3xl lg:text-4xl font-normal leading-tight tracking-tight">
+            <h2 className="font-heading font-bold text-xl sm:text-2xl md:text-3xl lg:text-[36px] leading-[1.2] tracking-[-0.02em]">
               {customHeading}
             </h2>
-            <p className="mt-2.5 sm:mt-3 text-xs sm:text-sm text-pink-100 leading-relaxed max-w-xl">
+            <p className="mt-2.5 sm:mt-3 text-sm sm:text-[15px] text-pink-100 leading-[1.65] max-w-xl">
               {customDescription}
             </p>
           </div>

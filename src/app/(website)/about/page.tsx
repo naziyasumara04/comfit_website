@@ -14,7 +14,11 @@ import {
 } from 'lucide-react';
 import { ReviewSection } from '@/components/about/ReviewSection';
 import { BulkOrderCTA } from '@/components/home/BulkOrderCTA';
+import { StatsSection } from '@/components/home/StatsSection';
+import { getStats } from '@/services/stats.service';
 import { Metadata } from 'next';
+
+export const instant = false;
 
 export const metadata: Metadata = {
   title: 'About Us | The Story of Comfit Foods – Joy has roots.',
@@ -22,7 +26,8 @@ export const metadata: Metadata = {
     'Ours begin in Gujarat. With papaya, possibility, and the belief that even the smallest ingredient can make a moment feel special. Comfit Foods, part of GHK Foods.',
 };
 
-export default function AboutPage() {
+export default async function AboutPage() {
+  const stats = await getStats({ activeOnly: true });
   const pillarCards = [
     {
       title: 'STEADY GROWTH',
@@ -101,13 +106,13 @@ export default function AboutPage() {
               <span className="text-[10px] sm:text-[11px] uppercase tracking-wider sm:tracking-[0.22em] font-semibold text-[#267B43] block mb-2 sm:mb-3">
                 OUR STORY · COMFIT FOODS / GHK FOODS
               </span>
-              <h1 className="font-serif text-3xl sm:text-5xl lg:text-7xl text-[#1C2C40] tracking-tight leading-[1.08] sm:leading-[1.06]">
+              <h1 className="font-heading font-bold text-3xl sm:text-5xl lg:text-6xl text-[#1C2C40] tracking-[-0.025em] leading-[1.08]">
                 Joy has roots.
               </h1>
             </div>
 
-            <div className="lg:col-span-5 space-y-2 sm:space-y-3">
-              <p className="text-xs sm:text-sm md:text-base text-stone-600 leading-relaxed">
+            <div className="lg:col-span-5 space-y-2.5 sm:space-y-3">
+              <p className="text-sm sm:text-[15px] md:text-base text-stone-600 leading-[1.68]">
                 Ours begin in Gujarat. With papaya, possibility, and the belief that even the smallest ingredient can make a moment feel special.
               </p>
               <p className="text-[11px] sm:text-xs uppercase tracking-wider sm:tracking-[0.2em] font-semibold text-[#C9184A]">
@@ -140,7 +145,7 @@ export default function AboutPage() {
             <div className="lg:col-span-5 flex flex-col justify-between space-y-4 sm:space-y-6 w-full">
               {/* Editorial Quote in Serif Italics */}
               <div className="pt-1 sm:pt-2">
-                <blockquote className="font-serif italic text-xl sm:text-2xl lg:text-3xl text-[#C9184A] leading-snug tracking-normal">
+                <blockquote className="font-heading font-semibold text-xl sm:text-2xl lg:text-[26px] text-[#C9184A] leading-[1.3] tracking-[-0.015em]">
                   From nature&apos;s canvas
                   <br />
                   to the baker&apos;s palette.
@@ -179,14 +184,14 @@ export default function AboutPage() {
                 <span className="inline-block px-3.5 py-1 rounded-full bg-pink-50 border border-pink-200 text-[#C9184A] text-[10px] font-semibold tracking-widest uppercase mb-2 sm:mb-3">
                   2021 AND BEYOND
                 </span>
-                <h2 className="font-serif text-2xl sm:text-4xl lg:text-5xl text-[#1C2C40] tracking-tight leading-tight">
+                <h2 className="font-heading font-bold text-2xl sm:text-4xl lg:text-[42px] text-[#1C2C40] tracking-[-0.025em] leading-[1.15]">
                   BUILDING TRUST
                   <br />
-                  SINCE <span className="font-light italic text-[#C9184A]">2021</span>
+                  SINCE <span className="font-semibold text-[#C9184A]">2021</span>
                 </h2>
               </div>
 
-              <p className="text-xs sm:text-sm text-stone-600 leading-relaxed pt-1">
+              <p className="text-sm sm:text-[15px] text-stone-600 leading-[1.7] pt-1">
                 Based in Sabarkantha, Gujarat, COMFIT FOODS is a passionate
                 manufacturer of premium Tutti Frutti under the trusted brand name
                 Tutti Frutti. What began as a vision to bring high-quality
@@ -194,7 +199,7 @@ export default function AboutPage() {
                 bakeries, retailers and food creators.
               </p>
 
-              <p className="text-xs sm:text-sm text-stone-600 leading-relaxed">
+              <p className="text-sm sm:text-[15px] text-stone-600 leading-[1.7]">
                 We transform carefully selected papayas into colourful, delicious
                 cubes used in bakery products, ice creams, pan masala and desserts.
                 Every batch is made with a commitment to authentic taste, hygiene
@@ -234,11 +239,11 @@ export default function AboutPage() {
                       </div>
                     </div>
 
-                    <h3 className="font-serif text-base font-semibold text-[#1C2C40] tracking-wide">
+                    <h3 className="font-heading text-sm sm:text-[15px] font-bold text-[#1C2C40] tracking-[0.02em]">
                       {card.title}
                     </h3>
 
-                    <p className="text-xs text-stone-500 leading-relaxed">
+                    <p className="text-xs sm:text-[13px] text-stone-500 leading-[1.65]">
                       {card.description}
                     </p>
                   </div>
@@ -300,7 +305,7 @@ export default function AboutPage() {
                   <span>VISIONARY LEADERSHIP & HERITAGE</span>
                 </span>
 
-                <h3 className="font-serif text-2xl sm:text-4xl lg:text-5xl text-[#1C2C40] tracking-tight leading-tight">
+                <h3 className="font-heading font-bold text-2xl sm:text-4xl lg:text-[42px] text-[#1C2C40] tracking-[-0.025em] leading-[1.15]">
                   Mr. Mohammadhusain
                 </h3>
 
@@ -311,13 +316,13 @@ export default function AboutPage() {
 
               {/* Inspiring Founder Quote */}
               <blockquote className="border-l-2 border-[#C9184A] pl-3.5 sm:pl-5 py-1">
-                <p className="font-serif italic text-sm sm:text-base md:text-lg text-stone-700 leading-snug">
+                <p className="font-heading font-medium text-sm sm:text-base md:text-lg text-stone-700 leading-[1.5]">
                   &ldquo;Every colourful cube should carry the same sweetness, crisp texture and pure joy as a homemade celebration.&rdquo;
                 </p>
               </blockquote>
 
               {/* Story Narrative */}
-              <div className="space-y-2.5 sm:space-y-3 text-xs sm:text-sm text-stone-600 leading-relaxed">
+              <div className="space-y-2.5 sm:space-y-3 text-sm sm:text-[15px] text-stone-600 leading-[1.7]">
                 <p>
                   Mr. Mohammadhusain is the driving force behind Comfit Foods.
                   With deep experience in confectionery and sweet manufacturing, he founded the brand with a firm commitment to purity, consistent cut quality, and authentic taste.
@@ -391,13 +396,13 @@ export default function AboutPage() {
               </span>
             </div>
 
-            <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl text-[#1C2C40] tracking-tight leading-tight">
+            <h2 className="font-heading font-bold text-3xl sm:text-4xl lg:text-[44px] text-[#1C2C40] tracking-[-0.025em] leading-[1.16]">
               FROM A SMALL TOWN IN GUJARAT
               <br />
               <span className="text-[#C9184A]">TO EVERY CELEBRATION</span>
             </h2>
 
-            <p className="text-xs sm:text-sm text-stone-600 leading-relaxed max-w-2xl mx-auto pt-1">
+            <p className="text-sm sm:text-[15px] text-stone-600 leading-[1.68] max-w-2xl mx-auto pt-1">
               Comfit Foods is dedicated to delivering tasty, premium snack and confectionery ingredients.
               Our goal is to bring happiness through flavour while maintaining absolute freshness and food safety.
             </p>
@@ -466,13 +471,16 @@ export default function AboutPage() {
         </div>
       </section>
 
+      {/* 4B. GROWTH & REACH — NUMBERS THAT REFLECT OUR DEDICATION */}
+      <StatsSection stats={stats} />
+
       {/* 5. WHY PEOPLE LOVE OUR TUTTI FRUTTI */}
       <section className="py-12 sm:py-20 lg:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 border-b border-stone-200/70">
         <div className="text-center max-w-3xl mx-auto space-y-2.5">
-          <h2 className="font-serif text-2xl sm:text-3xl lg:text-[40px] text-[#1C2C40] tracking-wide uppercase font-normal">
+          <h2 className="font-heading font-bold text-2xl sm:text-3xl lg:text-[38px] text-[#1C2C40] tracking-[-0.015em] uppercase leading-[1.2]">
             WHY PEOPLE LOVE OUR TUTTI FRUTTI
           </h2>
-          <p className="text-xs sm:text-sm text-stone-500 leading-relaxed max-w-xl mx-auto">
+          <p className="text-sm sm:text-[15px] text-stone-500 leading-[1.65] max-w-xl mx-auto">
             Simple ingredients, celebrated taste, and trusted quality.
           </p>
         </div>

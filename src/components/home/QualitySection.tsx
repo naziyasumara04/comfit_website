@@ -13,14 +13,14 @@ export const QualitySection: React.FC = () => {
             <span className="text-[10px] sm:text-[11px] uppercase tracking-wider sm:tracking-[0.22em] font-semibold text-[#267B43] block mb-2 sm:mb-3">
               CARE, FROM FRUIT TO FINISH
             </span>
-            <h2 className="font-serif text-2xl sm:text-3xl lg:text-4xl text-[#1C2C40] leading-snug tracking-tight">
+            <h2 className="font-heading font-bold text-2xl sm:text-3xl lg:text-[38px] text-[#1C2C40] leading-[1.2] tracking-[-0.02em]">
               A joyful ingredient deserves a thoughtful process.
             </h2>
           </div>
 
           {/* Right: Description & CTA */}
           <div className="lg:col-span-5 flex flex-col justify-center space-y-3 sm:space-y-4">
-            <p className="text-xs sm:text-sm text-stone-700 leading-relaxed">
+            <p className="text-sm sm:text-[15px] text-stone-700 leading-[1.68]">
               From preparation to high-barrier sealed pouches, discover the care behind the cubes — and the practical details behind every pack.
             </p>
 

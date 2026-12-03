@@ -113,7 +113,7 @@ export const ReviewSection: React.FC = () => {
         
         {/* Section Heading: Exact Reference 2 Typography */}
         <div className="text-center max-w-3xl mx-auto space-y-3">
-          <h2 className="font-serif text-3xl sm:text-4xl lg:text-[42px] text-[#1C2C40] tracking-wide uppercase font-normal leading-tight">
+          <h2 className="font-heading font-bold text-3xl sm:text-4xl lg:text-[40px] text-[#1C2C40] tracking-[-0.015em] uppercase leading-[1.18]">
             GOOD WORDS. SWEET MEMORIES.
           </h2>
         </div>
@@ -126,8 +126,8 @@ export const ReviewSection: React.FC = () => {
               style={{ backgroundColor: rev.bgColor }}
               className="rounded-2xl sm:rounded-3xl p-5 sm:p-7 lg:p-9 text-white shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1 flex flex-col justify-between min-h-[200px] sm:min-h-[220px]"
             >
-              {/* Quote text in Serif Italic */}
-              <blockquote className="font-serif italic text-sm sm:text-base lg:text-lg leading-relaxed text-white">
+              {/* Quote text */}
+              <blockquote className="font-heading font-medium text-sm sm:text-base lg:text-[17px] leading-[1.6] text-white">
                 &ldquo;{rev.quote}&rdquo;
               </blockquote>
 
@@ -180,10 +180,10 @@ export const ReviewSection: React.FC = () => {
                     <Sparkles className="w-3 h-3 text-[#C9184A]" />
                     <span>COMMUNITY VOICES</span>
                   </span>
-                  <h3 className="font-serif text-xl sm:text-2xl lg:text-3xl text-[#1C2C40] tracking-tight">
+                  <h3 className="font-heading font-bold text-xl sm:text-2xl lg:text-3xl text-[#1C2C40] tracking-[-0.02em]">
                     Share Your Comfit Experience
                   </h3>
-                  <p className="text-xs sm:text-sm text-stone-500 leading-relaxed">
+                  <p className="text-sm text-stone-500 leading-[1.65]">
                     Whether you bake at home, run a professional bakery, or distribute confectionery — tell us how our Tutti Frutti tasted!
                   </p>
                 </div>

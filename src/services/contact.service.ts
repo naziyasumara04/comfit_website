@@ -95,3 +95,49 @@ export async function getContactMessages(): Promise<ContactMessage[]> {
 
   return inMemoryMessages;
 }
+
+export async function updateContactStatus(
+  id: string,
+  status: 'unread' | 'read' | 'replied'
+): Promise<boolean> {
+  try {
+    if (typeof window !== 'undefined') {
+      const res = await fetch('/api/contact', {
+        method: 'PATCH',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ id, status }),
+      });
+      if (res.ok) {
+        const msg = inMemoryMessages.find((m) => m.id === id);
+        if (msg) msg.status = status;
+        return true;
+      }
+    }
+  } catch (err) {
+    console.warn('Update contact status note:', err);
+  }
+  const msg = inMemoryMessages.find((m) => m.id === id);
+  if (msg) {
+    msg.status = status;
+    return true;
+  }
+  return false;
+}
+
+export async function deleteContactMessage(id: string): Promise<boolean> {
+  try {
+    if (typeof window !== 'undefined') {
+      const res = await fetch(`/api/contact?id=${encodeURIComponent(id)}`, {
+        method: 'DELETE',
+      });
+      if (res.ok) {
+        inMemoryMessages = inMemoryMessages.filter((m) => m.id !== id);
+        return true;
+      }
+    }
+  } catch (err) {
+    console.warn('Delete contact message note:', err);
+  }
+  inMemoryMessages = inMemoryMessages.filter((m) => m.id !== id);
+  return true;
+}

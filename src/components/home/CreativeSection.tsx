@@ -13,13 +13,13 @@ export const CreativeSection: React.FC = () => {
             <span className="text-[10px] sm:text-[11px] uppercase tracking-wider sm:tracking-[0.22em] font-semibold text-stone-500 block mb-2">
               THE INGREDIENT SOUL OF CREATIVITY
             </span>
-            <h2 className="font-serif text-2xl sm:text-3xl md:text-4xl lg:text-5xl text-[#1C2C40] leading-tight tracking-tight">
+            <h2 className="font-heading font-bold text-2xl sm:text-3xl md:text-4xl lg:text-[42px] text-[#1C2C40] leading-[1.16] tracking-[-0.025em]">
               Inspiring Creations, One Colourful Bite at a Time.
             </h2>
           </div>
 
           <div className="lg:col-span-4">
-            <p className="text-xs sm:text-sm text-stone-600 leading-relaxed">
+            <p className="text-sm sm:text-[15px] text-stone-600 leading-[1.68]">
               Explore endless possibilities with Comfit Tutti Frutti — make every treat more colourful and delicious.
             </p>
           </div>
@@ -48,10 +48,10 @@ export const CreativeSection: React.FC = () => {
                 <span className="text-[10px] sm:text-[11px] uppercase tracking-[0.2em] font-semibold text-stone-500 block mb-1.5">
                   {item.category}
                 </span>
-                <h3 className="font-serif text-xl sm:text-2xl text-[#1C2C40] font-medium leading-snug group-hover:text-[#C9184A] transition-colors">
+                <h3 className="font-heading font-bold text-lg sm:text-xl text-[#1C2C40] leading-[1.3] tracking-[-0.015em] group-hover:text-[#C9184A] transition-colors">
                   {item.title}
                 </h3>
-                <p className="mt-2 text-xs sm:text-[13px] text-stone-600 leading-relaxed">
+                <p className="mt-2 text-xs sm:text-sm text-stone-600 leading-[1.65]">
                   {item.description}
                 </p>
               </div>

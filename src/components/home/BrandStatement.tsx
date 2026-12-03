@@ -15,11 +15,11 @@ export const BrandStatement: React.FC = () => {
             </p>
           </div>
 
-          {/* Right: Editorial Serif Quote */}
+          {/* Right: Editorial Quote */}
           <div className="lg:col-span-8">
-            <h2 className="font-serif text-xl sm:text-2xl md:text-3xl lg:text-4xl text-[#1C2C40] leading-snug tracking-normal">
+            <h2 className="font-heading font-bold text-xl sm:text-2xl md:text-3xl lg:text-[34px] text-[#1C2C40] leading-[1.3] tracking-[-0.02em]">
               Bright Colours. Delicious Moments.{' '}
-              <span className="text-stone-500 font-light block sm:inline mt-1 sm:mt-0">
+              <span className="text-stone-500 font-normal block sm:inline mt-1 sm:mt-0">
                 A little sweetness, a lot of happiness in every creation.
               </span>
             </h2>

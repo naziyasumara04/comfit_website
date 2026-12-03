@@ -78,16 +78,16 @@ export const ProductDetailView: React.FC<ProductDetailViewProps> = ({
               </span>
             </div>
 
-            <h1 className="font-serif text-2xl sm:text-3xl md:text-4xl lg:text-5xl text-[#1C2C40] tracking-tight leading-[1.14] sm:leading-[1.12]">
+            <h1 className="font-heading font-bold text-2xl sm:text-3xl md:text-4xl lg:text-[46px] text-[#1C2C40] tracking-[-0.025em] leading-[1.14]">
               {product.name}
             </h1>
 
-            <p className="mt-2.5 sm:mt-3 text-xs sm:text-sm font-semibold tracking-wider sm:tracking-[0.16em] uppercase text-[#C9184A]">
+            <p className="mt-2.5 sm:mt-3 text-xs sm:text-[13px] font-semibold tracking-wider sm:tracking-[0.14em] uppercase text-[#C9184A]">
               {product.short_description}
             </p>
           </div>
 
-          <div className="prose text-xs sm:text-sm text-stone-600 leading-relaxed pt-2 border-t border-stone-200">
+          <div className="prose text-sm sm:text-[15px] text-stone-600 leading-[1.7] pt-2 border-t border-stone-200">
             <p>{product.description}</p>
           </div>
 
@@ -154,7 +154,7 @@ export const ProductDetailView: React.FC<ProductDetailViewProps> = ({
 
       {/* Detailed Technical Specifications Table */}
       <div className="mt-12 sm:mt-20 lg:mt-24 pt-8 sm:pt-12 border-t border-stone-200">
-        <h3 className="font-serif text-xl sm:text-2xl md:text-3xl text-[#1C2C40] mb-4 sm:mb-6 tracking-tight">
+        <h3 className="font-heading font-bold text-xl sm:text-2xl md:text-3xl text-[#1C2C40] mb-4 sm:mb-6 tracking-[-0.02em]">
           Technical Specifications & Ingredients
         </h3>
         <div className="bg-[#FAF7F2] rounded-2xl p-4 sm:p-6 lg:p-8 border border-stone-200/90 shadow-sm smooth-scroll-x">
@@ -193,7 +193,7 @@ export const ProductDetailView: React.FC<ProductDetailViewProps> = ({
       {relatedProducts.length > 0 && (
         <div className="mt-16 sm:mt-24 pt-12 border-t border-stone-200">
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-6 sm:mb-8">
-            <h3 className="font-serif text-xl sm:text-2xl md:text-3xl text-[#1C2C40] tracking-tight">
+            <h3 className="font-heading font-bold text-xl sm:text-2xl md:text-3xl text-[#1C2C40] tracking-[-0.02em]">
               Explore Other Colours
             </h3>
             <Link

@@ -38,13 +38,13 @@ export default async function ProductsPage() {
             <span className="text-[10px] sm:text-[11px] uppercase tracking-wider sm:tracking-[0.22em] font-semibold text-[#267B43] block mb-2">
               THE COMFIT COLLECTION · SABARKANTHA, GUJARAT
             </span>
-            <h1 className="font-serif text-3xl sm:text-4xl md:text-5xl lg:text-6xl text-[#1C2C40] tracking-tight leading-[1.14] sm:leading-[1.12]">
+            <h1 className="font-heading font-bold text-3xl sm:text-4xl md:text-5xl lg:text-[54px] text-[#1C2C40] tracking-[-0.025em] leading-[1.12]">
               Find your colour of joy.
             </h1>
-            <p className="mt-3 sm:mt-4 text-xs md:text-sm font-semibold tracking-wider sm:tracking-[0.16em] uppercase text-[#C9184A]">
+            <p className="mt-3 sm:mt-4 text-xs md:text-[13px] font-semibold tracking-wider sm:tracking-[0.16em] uppercase text-[#C9184A]">
               TASTE THE COLOURS OF JOY · CANDIED PAPAYA RANGE
             </p>
-            <p className="mt-4 sm:mt-5 text-xs sm:text-sm md:text-base text-stone-600 leading-relaxed">
+            <p className="mt-4 sm:mt-5 text-sm sm:text-[15px] md:text-base text-stone-600 leading-[1.68]">
               Explore our complete range of candied papaya Tutti Frutti. Meticulously diced, gently candied and vacuum-sealed for consistent culinary excellence in bakeries and kitchens nationwide.
             </p>
           </div>

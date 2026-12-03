@@ -45,6 +45,24 @@ export const QuickEnquiryModal: React.FC<QuickEnquiryModalProps> = ({ product, o
       });
 
       if (res.success) {
+        // Also log into product-specific enquiries module for B2B tracking
+        fetch('/api/admin/product-enquiries', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            product_id: product.id,
+            product_name: product.name,
+            customer_name: formData.fullName,
+            company_name: formData.companyName,
+            email: formData.email,
+            phone: formData.phone,
+            pack_format: formData.estimatedQuantity,
+            quantity: formData.estimatedQuantity,
+            city: formData.deliveryRegion || 'India',
+            message: formData.message,
+            status: 'pending',
+          }),
+        }).catch(() => {});
         setIsSuccess(true);
       } else {
         setErrorMsg('Failed to submit enquiry. Please try again.');

@@ -54,13 +54,13 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product, onEnquire }) 
               className="w-2.5 h-2.5 rounded-full flex-shrink-0"
               style={{ backgroundColor: product.color_code || '#C9184A' }}
             />
-            <h3 className="font-serif text-base sm:text-lg font-semibold text-[#1C2C40] group-hover:text-[#C9184A] transition-colors line-clamp-1">
+            <h3 className="font-heading text-base sm:text-[17px] font-bold text-[#1C2C40] tracking-[-0.015em] group-hover:text-[#C9184A] transition-colors line-clamp-1">
               <Link href={`/products/${product.slug}`}>{product.name}</Link>
             </h3>
           </div>
 
           {/* Description */}
-          <p className="mt-2 text-xs sm:text-[13px] text-stone-500 leading-relaxed line-clamp-2">
+          <p className="mt-2 text-xs sm:text-[13px] text-stone-500 leading-[1.62] line-clamp-2">
             {product.short_description}
           </p>
         </div>

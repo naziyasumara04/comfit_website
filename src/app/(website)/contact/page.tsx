@@ -39,13 +39,13 @@ export default function ContactPage() {
               <span className="text-[10px] sm:text-[11px] uppercase tracking-wider sm:tracking-[0.22em] font-semibold text-[#267B43] block mb-2 sm:mb-3">
                 COMFIT FOODS · WE&apos;D LOVE TO HEAR FROM YOU
               </span>
-              <h1 className="font-serif text-3xl sm:text-4xl md:text-5xl lg:text-6xl text-[#1C2C40] tracking-tight leading-[1.14] sm:leading-[1.12]">
+              <h1 className="font-heading font-bold text-3xl sm:text-4xl md:text-5xl lg:text-[54px] text-[#1C2C40] tracking-[-0.025em] leading-[1.12]">
                 Something sweet starts with hello.
               </h1>
-              <p className="mt-3 sm:mt-4 text-xs md:text-sm font-semibold tracking-wider sm:tracking-[0.16em] uppercase text-[#C9184A]">
+              <p className="mt-3 sm:mt-4 text-xs md:text-[13px] font-semibold tracking-wider sm:tracking-[0.16em] uppercase text-[#C9184A]">
                 TASTE THE COLOURS OF JOY · GET IN TOUCH
               </p>
-              <p className="mt-4 sm:mt-5 text-xs sm:text-sm md:text-base text-stone-600 leading-relaxed max-w-xl">
+              <p className="mt-4 sm:mt-5 text-sm sm:text-[15px] md:text-base text-stone-600 leading-[1.68] max-w-xl">
                 A product question, a new recipe idea, or a commercial discussion about your business. There&apos;s a place for it here.
               </p>
             </div>
@@ -145,7 +145,7 @@ export default function ContactPage() {
                   </div>
                 </div>
 
-                <h3 className="font-serif text-3xl text-[#1C2C40]">
+                <h3 className="font-heading font-bold text-3xl text-[#1C2C40] tracking-[-0.02em] leading-[1.15]">
                   Vadali.
                   <br />
                   Sabarkantha.
@@ -190,10 +190,10 @@ export default function ContactPage() {
               <span className="text-[11px] uppercase tracking-[0.22em] font-semibold text-stone-500 block mb-2">
                 A FEW USEFUL ANSWERS
               </span>
-              <h2 className="font-serif text-3xl sm:text-4xl text-[#1C2C40] leading-tight">
+              <h2 className="font-heading font-bold text-3xl sm:text-4xl text-[#1C2C40] leading-[1.18] tracking-[-0.02em]">
                 Before you say hello.
               </h2>
-              <p className="mt-4 text-xs sm:text-sm text-stone-600 leading-relaxed max-w-sm">
+              <p className="mt-4 text-sm sm:text-[15px] text-stone-600 leading-[1.68] max-w-sm">
                 The practical things, all in one place. For anything else, just ask.
               </p>
             </div>

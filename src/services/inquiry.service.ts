@@ -142,3 +142,21 @@ export async function updateInquiryStatus(id: string, status: InquiryStatus): Pr
   }
   return false;
 }
+
+export async function deleteBulkInquiry(id: string): Promise<boolean> {
+  try {
+    if (typeof window !== 'undefined') {
+      const res = await fetch(`/api/inquiries?id=${encodeURIComponent(id)}`, {
+        method: 'DELETE',
+      });
+      if (res.ok) {
+        inMemoryInquiries = inMemoryInquiries.filter((i) => i.id !== id);
+        return true;
+      }
+    }
+  } catch (err) {
+    console.warn('Delete inquiry note:', err);
+  }
+  inMemoryInquiries = inMemoryInquiries.filter((i) => i.id !== id);
+  return true;
+}

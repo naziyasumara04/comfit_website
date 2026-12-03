@@ -31,7 +31,7 @@ export const Accordion: React.FC<AccordionProps> = ({ items }) => {
               className="w-full flex items-center justify-between text-left group min-h-[44px] py-1"
               aria-expanded={isOpen}
             >
-              <span className="font-serif text-base sm:text-lg md:text-xl text-[#1C2C40] group-hover:text-[#C9184A] transition-colors pr-3 sm:pr-4">
+              <span className="font-heading font-semibold text-base sm:text-lg text-[#1C2C40] group-hover:text-[#C9184A] transition-colors pr-3 sm:pr-4 tracking-[-0.01em] leading-snug">
                 {item.question}
               </span>
               <span className="text-stone-400 group-hover:text-stone-800 transition-transform duration-200 flex-shrink-0">

@@ -21,8 +21,9 @@
   --color-brand-border: #E8E2D8;
   --color-brand-card: #FFFFFF;
 
-  --font-serif: var(--font-playfair), "Playfair Display", Georgia, serif;
-  --font-sans: var(--font-jakarta), "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-heading: var(--font-manrope), "Manrope", system-ui, -apple-system, sans-serif;
+  --font-serif: var(--font-manrope), "Manrope", system-ui, -apple-system, sans-serif;
+  --font-sans: var(--font-inter), "Inter", system-ui, -apple-system, sans-serif;
 }
 
 :root {
@@ -38,12 +39,23 @@ html {
 body {
   background-color: var(--background);
   color: var(--foreground);
-  font-family: var(--font-jakarta), "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  font-family: var(--font-inter), "Inter", system-ui, -apple-system, sans-serif;
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  line-height: 1.6;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   overflow-x: hidden;
   max-width: 100vw;
   position: relative;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-manrope), "Manrope", system-ui, -apple-system, sans-serif;
+  text-rendering: optimizeLegibility;
+}
+
+button, input, select, textarea, nav {
+  font-family: var(--font-inter), "Inter", system-ui, -apple-system, sans-serif;
 }
 
 /* Prevent unwanted horizontal scrolling and assure responsive media containment */
@@ -71,22 +83,21 @@ img, video, canvas, svg {
   }
 }
 
-/* Custom Editorial Typography Classes */
-.font-serif {
-  font-family: var(--font-playfair), "Playfair Display", Georgia, serif !important;
+/* Consistent Typography Classes (Manrope headings + Inter body) */
+.font-serif,
+.font-heading,
+.font-display {
+  font-family: var(--font-manrope), "Manrope", system-ui, -apple-system, sans-serif !important;
 }
 
 .font-sans {
-  font-family: var(--font-jakarta), "Plus Jakarta Sans", system-ui, -apple-system, sans-serif !important;
-}
-
-.font-display {
-  font-family: var(--font-playfair), "Playfair Display", Georgia, serif !important;
+  font-family: var(--font-inter), "Inter", system-ui, -apple-system, sans-serif !important;
 }
 
 .text-editorial-title {
-  font-family: var(--font-serif);
-  letter-spacing: -0.02em;
+  font-family: var(--font-manrope), "Manrope", system-ui, -apple-system, sans-serif;
+  font-weight: 700;
+  letter-spacing: -0.025em;
   line-height: 1.12;
 }
 

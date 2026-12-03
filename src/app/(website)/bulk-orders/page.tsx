@@ -19,7 +19,7 @@ export default function BulkOrdersPage() {
       <section className="relative bg-[#FFFCF8] pt-8 sm:pt-12 md:pt-16 pb-12 sm:pb-16 lg:pb-24 border-b border-stone-200/60 overflow-hidden">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-12 lg:gap-16 items-center">
-            
+
             {/* Left Column: Story & CTAs */}
             <div className="lg:col-span-6 flex flex-col justify-center">
               {/* Green Category Micro-label */}
@@ -30,7 +30,7 @@ export default function BulkOrdersPage() {
               </div>
 
               {/* Giant Editorial Heading */}
-              <h1 className="font-serif text-3xl sm:text-4xl md:text-5xl lg:text-6xl text-[#1C2C40] leading-[1.14] sm:leading-[1.12] tracking-tight">
+              <h1 className="font-heading font-bold text-3xl sm:text-4xl md:text-5xl lg:text-[54px] text-[#1C2C40] leading-[1.12] tracking-[-0.025em]">
                 Your craft.
                 <br />
                 Our colours.
@@ -39,12 +39,12 @@ export default function BulkOrdersPage() {
               </h1>
 
               {/* Pink Subtitle */}
-              <p className="mt-3 sm:mt-4 text-[11px] sm:text-xs md:text-sm font-semibold tracking-wider sm:tracking-[0.16em] uppercase text-[#C9184A]">
+              <p className="mt-3 sm:mt-4 text-[11px] sm:text-xs md:text-[13px] font-semibold tracking-wider sm:tracking-[0.16em] uppercase text-[#C9184A]">
                 TASTE THE COLOURS OF JOY · COMMERCIAL RANGE
               </p>
 
               {/* Intro Paragraph */}
-              <p className="mt-4 sm:mt-5 text-xs sm:text-sm md:text-base text-stone-600 leading-relaxed max-w-xl">
+              <p className="mt-4 sm:mt-5 text-sm sm:text-[15px] md:text-base text-stone-600 leading-[1.68] max-w-xl">
                 A colourful ingredient for the way you do business. Let&apos;s talk Tutti Frutti for your bakery, distribution network or retail shelves.
               </p>
 
@@ -151,10 +151,10 @@ export default function BulkOrdersPage() {
               <span className="text-[11px] uppercase tracking-[0.22em] font-semibold text-[#267B43] block mb-2">
                 PACKED FOR YOUR REQUIREMENTS
               </span>
-              <h2 className="font-serif text-3xl sm:text-4xl text-[#1C2C40] leading-tight">
+              <h2 className="font-heading font-bold text-3xl sm:text-4xl text-[#1C2C40] leading-[1.18] tracking-[-0.02em]">
                 Room for your next big idea.
               </h2>
-              <p className="mt-4 text-xs sm:text-sm text-stone-600 leading-relaxed">
+              <p className="mt-4 text-sm sm:text-[15px] text-stone-600 leading-[1.68]">
                 Corrugated master cartons in three commercial formats. Product and packing requirements are discussed with your enquiry.
               </p>
             </div>
@@ -166,7 +166,7 @@ export default function BulkOrdersPage() {
                   key={format.size}
                   className="bg-white p-7 rounded-2xl border border-stone-200/90 text-center shadow-sm hover:shadow-lg hover:-translate-y-1 transition-all duration-300 group"
                 >
-                  <div className="font-serif text-4xl sm:text-5xl font-light text-[#C9184A] mb-2 group-hover:scale-105 transition-transform duration-300">
+                  <div className="font-heading text-4xl sm:text-5xl font-extrabold text-[#C9184A] tracking-[-0.03em] mb-2 group-hover:scale-105 transition-transform duration-300">
                     {format.size}
                   </div>
                   <span className="text-[11px] uppercase tracking-widest font-semibold text-[#1C2C40] block">
@@ -194,10 +194,10 @@ export default function BulkOrdersPage() {
                 <span className="text-[11px] uppercase tracking-[0.22em] font-semibold text-stone-500 block mb-2">
                   LET&apos;S TALK TRADE
                 </span>
-                <h2 className="font-serif text-3xl sm:text-4xl text-[#1C2C40] leading-tight">
+                <h2 className="font-heading font-bold text-3xl sm:text-4xl text-[#1C2C40] leading-[1.18] tracking-[-0.02em]">
                   Tell us what you have in mind.
                 </h2>
-                <p className="mt-4 text-xs sm:text-sm text-stone-600 leading-relaxed">
+                <p className="mt-4 text-sm sm:text-[15px] text-stone-600 leading-[1.68]">
                   Share a few details about your business, the product you&apos;re interested in and the volume you need. We&apos;ll use them to begin a focused conversation.
                 </p>
               </div>
@@ -248,7 +248,7 @@ export default function BulkOrdersPage() {
               <span className="text-[11px] uppercase tracking-[0.22em] font-semibold text-stone-500 block mb-2">
                 WHAT HAPPENS NEXT
               </span>
-              <h2 className="font-serif text-3xl sm:text-4xl text-[#1C2C40]">
+              <h2 className="font-heading font-bold text-3xl sm:text-4xl text-[#1C2C40] tracking-[-0.02em] leading-[1.18]">
                 A conversation, not a complication.
               </h2>
             </div>
@@ -320,10 +320,10 @@ export default function BulkOrdersPage() {
               <span className="text-[10px] sm:text-[11px] uppercase tracking-[0.22em] font-semibold text-stone-500 block">
                 HAVE QUESTIONS BEFORE SUBMITTING?
               </span>
-              <h3 className="font-serif text-2xl sm:text-3xl text-[#1C2C40] tracking-tight">
+              <h3 className="font-heading font-bold text-2xl sm:text-3xl text-[#1C2C40] tracking-[-0.02em] leading-[1.2]">
                 We&apos;re here to help you get started.
               </h3>
-              <p className="text-xs sm:text-sm text-stone-600 leading-relaxed">
+              <p className="text-sm sm:text-[15px] text-stone-600 leading-[1.68]">
                 Speak directly with our team in Sabarkantha, Gujarat or send us a general enquiry.
               </p>
             </div>
